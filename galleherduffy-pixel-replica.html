@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GalleherDuffy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.4/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="galleher.css" rel="stylesheet" />
+  <style>
+    .hero-slides {
+      position: relative;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .hero-slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      transition: opacity .4s ease;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .hero-slide.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .hero-arrow {
+      z-index: 2;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="top">
+    <div class="wrap top-row">
+      <div class="logo">
+        <img src="https://www.galleherduffy.com/media/nextgenimages/media/logo/default/galleher-duffy-horizontal-logo-footer-new.webp" alt="GalleherDuffy Company Logo"
+          class="img-fluid galleher-logo">
+      </div>
+      <form class="search">
+        <input type="text" placeholder="Search entire store here…">
+        <button type="submit" aria-label="Search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+        </button>
+      </form>
+      <div class="top-actions">
+        <div class="top-action">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="8" r="4" />
+            <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" />
+          </svg>
+          <div>
+            <div class="l1">Welcome</div>
+            <div class="l2">Sign In</div>
+          </div>
+        </div>
+        <div class="top-action">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="M3 7l9 6 9-6" />
+          </svg>
+          <div class="l2">Contact Us</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sub">
+    <div class="wrap sub-row">
+      <div class="all-products">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+        ALL PRODUCTS
+        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+          <polyline points="6 9 12 15 18 9" />
+        </svg>
+      </div>
+      <div class="sub-links">
+        <a href="#brands">Shop By Brand</a>
+        <a href="#distribution">Locations</a>
+        <a href="#">Event Calendar</a>
+        <a href="#resources">Resources ▾</a>
+        <a href="#">Clearance</a>
+      </div>
+      <a href="#" class="sub-cta">Sign Up For GalleherDuffy Online Access</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <div class="hero-slides">
+      <div class="hero-slide active">
+        <div class="ph">
+          <img src="https://www.galleherduffy.com/media/wysiwyg/tom-duffy-slider-image-1_1.jpg" alt="GalleherDuffy Store Interior" class="img-fluid"/>
+        </div>
+      </div>
+      <div class="hero-slide">
+        <div class="ph" >
+          <img src="https://www.galleherduffy.com/media/wysiwyg/homepage-slider3.jpg" alt="GalleherDuffy Showroom A" class="img-fluid"/>
+        </div>
+      </div>
+      <div class="hero-slide">
+        <div class="ph">
+          <img src="https://www.galleherduffy.com/media/wysiwyg/tom-duffy-slider-image-1_1.jpg" alt="GalleherDuffy Showroom B" class="img-fluid"/>
+        </div>
+      </div>
+    </div>
+    <div class="hero-arrow left" data-direction="prev" role="button" aria-label="Previous slide"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="2.6">
+        <polyline points="15 18 9 12 15 6" />
+      </svg></div>
+    <div class="hero-arrow right" data-direction="next" role="button" aria-label="Next slide"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="2.6">
+        <polyline points="9 18 15 12 9 6" />
+      </svg></div>
+  </div>
+
+  <div class="headline">
+    <h1>FROM SUB-FLOOR TO SURFACE, GALLEHERDUFFY'S GOT YOU COVERED!</h1>
+    <p>Shop all your flooring project needs from start to finish at GalleherDuffy Company</p>
+  </div>
+
+  <div class="wrap">
+    <div class="service-grid">
+
+      <div class="service-card">
+        <div class="service-photo ph light" data-label="Residential">
+          <img src="https://www.galleherduffy.com/media/nextgenimages/media/wysiwyg/residential-flooring_2.webp" class="img-fluid"/>
+        </div>
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 11l9-7 9 7" />
+            <path d="M5 10v10h14V10" />
+          </svg></div>
+        <div class="service-body">
+          <h3>RESIDENTIAL</h3>
+          <p>GalleherDuffy offers an extensive selection of hardwood, waterproof LVT, laminate and wood residential
+            products for all flooring projects.</p>
+          <a href="#" class="btn-learn">Learn More <svg width="11" height="11" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="3">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg></a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-photo ph light" data-label="Commercial">
+          <img src="https://www.galleherduffy.com/media/nextgenimages/media/wysiwyg/commercial-lvt-flooring_2.webp" class="img-fluid"/>
+
+        </div>
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="4" y="3" width="16" height="18" rx="1" />
+            <line x1="8" y1="8" x2="8" y2="8.01" />
+            <line x1="12" y1="8" x2="12" y2="8.01" />
+            <line x1="16" y1="8" x2="16" y2="8.01" />
+          </svg></div>
+        <div class="service-body">
+          <h3>COMMERCIAL</h3>
+          <p>A single source solution from specification to installation for concrete, epoxy, rubber, ESD, SPC and LVT
+            commercial projects.</p>
+          <a href="#" class="btn-learn">Learn More <svg width="11" height="11" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="3">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg></a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-photo ph light" data-label="Installation">
+          <img src="https://www.galleherduffy.com/media/nextgenimages/media/wysiwyg/installation-supplies.webp" class="img-fluid"/>
+        </div>
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path
+              d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.4-3.4a4 4 0 01-5.4 5.4L4.6 22.5 1.5 19.4 12.6 8.3a4 4 0 015.4-5.4z" />
+          </svg></div>
+        <div class="service-body">
+          <h3>INSTALLATION</h3>
+          <p>Flooring installation supplies for carpet, tile, hardwood, laminate, vinyl, rubber, concrete and more. From
+            slab to surface, from start to...</p>
+          <a href="#" class="btn-learn">Learn More <svg width="11" height="11" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="3">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg></a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-photo ph light" data-label="Design Center">
+          <img src="https://www.galleherduffy.com/media/nextgenimages/media/wysiwyg/design-center-image.webp" class="img-fluid"/>
+        </div>
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="4" width="18" height="16" rx="1" />
+            <path d="M3 9h18" />
+            <path d="M8 4v5" />
+          </svg></div>
+        <div class="service-body">
+          <h3>DESIGN CENTER</h3>
+          <p>Our Design Centers offer an enhanced experience to designers and end-users, including homeowners and
+            developers. We...</p>
+          <a href="#" class="btn-learn">Learn More <svg width="11" height="11" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="3">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="about">
+      <div class="about-row">
+        <div class="about-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M4 21V9l8-6 8 6v12" />
+            <path d="M9 21v-6h6v6" />
+          </svg></div>
+        <p>GalleherDuffy is one of the nation's largest distributors of flooring and installation supplies, with 43
+          convenient branch locations across Arizona, California, Oregon, Nevada, Utah, Washington, and Texas. Supported
+          by more than 879,000 square feet of warehouse space, our extensive inventory includes tools and materials for
+          any type of flooring project—demo, prep, installation, repair, sound control, waterproofing, and dust
+          containment—as well as a wide selection of high-quality flooring products such as hardwood, luxury vinyl
+          plank, tile, laminate, rubber, and more.</p>
+      </div>
+      <div class="about-row">
+        <div class="about-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="8" cy="8" r="3" />
+            <circle cx="16" cy="8" r="3" />
+            <path d="M2 21c0-4 3-6 6-6s6 2 6 6" />
+            <path d="M12 21c0-3.5 2.5-5.5 6-5.5s6 2 6 5.5" />
+          </svg></div>
+        <p>As a one-stop shop for residential and commercial flooring professionals, we are dedicated to supporting your
+          projects from slab to surface, start to finish. Our team is committed to exceptional service in credit, order
+          fulfillment, inventory management, and delivery—helping you keep the promises you make to your customers.</p>
+      </div>
+      <div class="about-row">
+        <div class="about-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="8" r="6" />
+            <path d="M9 13l-2 8 5-3 5 3-2-8" />
+          </svg></div>
+        <p>GalleherDuffy is part of Artivo Surfaces, a national leader in flooring and tile distribution formed through
+          the strategic integration of Galleher, Tom Duffy Company, Trinity Hardwood, and Virginia Tile. Backed by
+          Transom Capital Group, Artivo is a national powerhouse spanning 20 states and is focused on delivering
+          innovative products, operational excellence, and unmatched customer support.</p>
+      </div>
+      <div class="about-row">
+        <div class="about-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M8 12l3 3 6-7" />
+            <path d="M2 12l4-4 3 2 5-6 4 3 4-2" />
+          </svg></div>
+        <p>Led by industry veterans and a shared commitment to quality, Artivo Surfaces is poised for continued growth
+          and leadership in the flooring industry—without losing the personalized service our customers know and trust.
+        </p>
+      </div>
+    </div>
+
+    <h2 class="cat-title">Shop by Category</h2>
+    <div class="cat-grid" id="categories">
+      <div class="cat-card">
+        <div class="cat-top">
+          <div class="cat-meta">
+            <div class="cat-icon"><i class="bi bi-droplet"></i></div>
+            <h4>Adhesives</h4>
+          </div>
+          <div class="cat-photo ph light" data-label="">
+            <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/Adhesives.webp" class="img-fluid"/>
+          </div>
+        </div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-top">
+          <div class="cat-meta">
+            <div class="cat-icon"><i class="bi bi-palette"></i></div>
+            <h4>Carpet &amp; Resilient Installation Supplies</h4>
+          </div>
+          <div class="cat-photo ph light" data-label="">
+            <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/Carpet_Resilient_Waterproof_Flooring_Installation_Supplies_.webp" class="img-fluid"/>
+          </div>
+        </div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-top">
+          <div class="cat-meta">
+            <div class="cat-icon"><i class="bi bi-bricks"></i></div>
+            <h4>Concrete Specialties</h4>
+          </div>
+          <div class="cat-photo ph light" data-label="">
+            <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/Concrete_Polishing_Finishing.webp" class="img-fluid"/>
+          </div>
+        </div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-top">
+          <div class="cat-meta">
+            <div class="cat-icon"><i class="bi bi-water"></i></div>
+            <h4>Floor Prep | Moisture &amp; Sound Control</h4>
+          </div>
+          <div class="cat-photo ph light" data-label="">
+            <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/FloorPrep_Underlayment_Moisture_Sound_Control.webp" class="img-fluid"/>
+          </div>
+        </div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-top">
+          <div class="cat-meta">
+            <div class="cat-icon"><i class="bi bi-building"></i></div>
+            <h4>Flooring - Commercial</h4>
+          </div>
+          <div class="cat-photo ph light" data-label="">
+            <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/Flooring-Commercial.webp" class="img-fluid"/>
+          </div>
+        </div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-top">
+          <div class="cat-meta">
+            <div class="cat-icon"><i class="bi bi-house-door"></i></div>
+            <h4>Flooring - Residential</h4>
+          </div>
+          <div class="cat-photo ph light" data-label="">
+            <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/Flooring-Residential.webp" class="img-fluid"/>
+          </div>
+        </div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-top">
+          <div class="cat-meta">
+            <div class="cat-icon"><i class="bi bi-hammer"></i></div>
+            <h4>Hardwood Installation Supplies</h4>
+          </div>
+          <div class="cat-photo ph light" data-label="">
+            <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/Hardwood_Installation_Tools_Supplies.webp" class="img-fluid"/>
+          </div>
+        </div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-top">
+          <div class="cat-meta">
+            <div class="cat-icon"><i class="bi bi-truck"></i></div>
+            <h4>Machines &amp; Large Equipment</h4>
+          </div>
+          <div class="cat-photo ph light" data-label="">
+            <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/Machines_Large_Equipment.webp" class="img-fluid"/>
+          </div>
+        </div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-top">
+          <div class="cat-meta">
+            <div class="cat-icon"><i class="bi bi-arrow-left-right"></i></div>
+            <h4>Moldings &amp; Transitions</h4>
+          </div>
+          <div class="cat-photo ph light" data-label="">
+            <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/Moldings_Transitions1.webp" class="img-fluid"/>
+          </div>
+        </div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-top">
+          <div class="cat-meta">
+            <div class="cat-icon"><i class="bi bi-border-all"></i></div>
+            <h4>Wall Base &amp; Treads</h4>
+          </div>
+          <div class="cat-photo ph light" data-label="">
+            <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/Rubber_Vinyl_Flooring_Wall_Base_Treads.webp" class="img-fluid"/>
+          </div>
+        </div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-top">
+          <div class="cat-meta">
+            <div class="cat-icon"><i class="bi bi-shield-lock"></i></div>
+            <h4>Safety | Surface Protection</h4>
+          </div>
+          <div class="cat-photo ph light" data-label="">
+            <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/Safety_Surface_Protection_Equipment.webp" class="img-fluid"/>
+          </div>
+        </div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-top">
+          <div class="cat-meta">
+            <div class="cat-icon"><i class="bi bi-grid-3x3-gap"></i></div>
+            <h4>Tile &amp; Stone Installation Supplies</h4>
+          </div>
+          <div class="cat-photo ph light" data-label="">
+            <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/Tile_Stone_Setting_Materials_Tools.webp" class="img-fluid"/>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="view-all-wrap">
+      <a href="#" class="btn-view-all">View All Categories <svg width="13" height="13" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2.8">
+          <line x1="5" y1="12" x2="19" y2="12" />
+          <polyline points="12 5 19 12 12 19" />
+        </svg></a>
+    </div>
+
+    <div class="dist-section" id="distribution">
+      <div class="dist-box">
+        <div class="dist-text">
+          <h2>Expert Distribution<br>Serving 7 Western States</h2>
+          <a href="#" class="btn-dist">Explore Locations Now! <svg width="12" height="12" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" stroke-width="3">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg></a>
+        </div>
+        <div class="dist-photo ph light" data-label="Delivery Fleet">
+          <img src="https://www.galleherduffy.com/media/nextgenimages/media/wysiwyg/GDC-Transport-Web-BannerII.webp" class="img-fluid"/>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="promo-section">
+    <div class="wrap">
+      <h2 class="promo-title">Featured Promotions</h2>
+      <div class="promo-wrap">
+        <div class="promo-arrow left" data-direction="prev" role="button" aria-label="Previous promotion"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="3">
+            <polyline points="15 18 9 12 15 6" />
+          </svg></div>
+        <div class="promo-slider">
+          <div class="promo-slide active">
+            <div class="promo-banner">
+              <img src="https://www.galleherduffy.com/media/wysiwyg/Builders_Block1280-250_4x-100.jpg" class="img-fluid"/>
+              <!-- <div class="promo-sika">
+                <div class="promo-tri"></div>
+                <div class="promo-build">BUILDING TRUST</div>
+              </div>
+              <div class="promo-mid">
+                <div class="promo-dates"><s>Special Offer Valid: April 1 – May 31, 2026</s> Extended through July 31, 2026,
+                  or while supplies last!</div>
+                <div class="promo-sale"><span class="promo-sale-text">SIKA SALE</span></div>
+                <div class="promo-extra">ADDITIONAL 25% FREE</div>
+              </div>
+              <div class="promo-right">
+                <div class="t1">SIKABOND T21</div>
+                <div class="t2">All-in-One Wood Flooring Adhesive, Sound Control and Unlimited Moisture Protection (5 gal)
+                </div>
+                <div class="t3">Get 5 Gallons for the Price of 4! Only at GalleherDuffy</div>
+              </div> -->
+            </div>
+          </div>
+          <div class="promo-slide">
+            <div class="promo-banner">
+              <img src="https://www.galleherduffy.com/media/wysiwyg/Mapei_1280x276_2.jpg" class="img-fluid"/>
+            </div>
+          </div>
+          <div class="promo-slide">
+            <div class="promo-banner">
+             <img src="https://www.galleherduffy.com/media/wysiwyg/Traxxc_1280x276-AZvegas.jpg" class="img-fluid"/>
+            </div>
+          </div>
+          <div class="promo-slide">
+            <div class="promo-banner">
+            <img src="https://www.galleherduffy.com/media/wysiwyg/Builders_Block1280-250_4x-100.jpg" class="img-fluid"/>
+            </div>
+          </div>
+          <div class="promo-slide">
+            <div class="promo-banner">
+             <img src="https://www.galleherduffy.com/media/wysiwyg/Builders_Block1280-250_4x-100.jpg" class="img-fluid"/>
+            </div>
+          </div>
+        </div>
+        <div class="promo-arrow right" data-direction="next" role="button" aria-label="Next promotion"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="3">
+            <polyline points="9 18 15 12 9 6" />
+          </svg></div>
+      </div>
+      <div class="promo-dots"><span class="active"></span><span></span><span></span><span></span><span></span></div>
+    </div>
+  </div>
+
+  <div class="brand-section" id="brands">
+    <div class="wrap">
+      <div class="brand-head">
+        <h2>Shop by Brand</h2>
+        <a href="#">VIEW ALL BRANDS →</a>
+      </div>
+      <div class="brand-panel">
+       <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/Mapei_Color.webp" class="img-fluid"/>
+       <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/Roppe_Color.webp" class="img-fluid"/>
+       <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/Sika_Color.webp" class="img-fluid"/>
+       <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/Ardex.webp" class="img-fluid"/>
+       <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/Bostik_Logo_Header2022.webp" class="img-fluid"/>
+       <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/Bona.webp" class="img-fluid"/>
+       <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/Shluter_Systems_Color.webp" class="img-fluid"/>
+       <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/Foundation.webp" class="img-fluid"/>
+       <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/ecore.webp" class="img-fluid"/>
+       <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/Traxx_Corp.webp" class="img-fluid"/>
+       <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/schonox_a_sika_brand_logo_CMYK.webp" class="img-fluid"/>
+       <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/GEMCORE_LAMINATE_1.webp" class="img-fluid"/>
+       <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/GEMCORE_LAMINATE_1.webp" class="img-fluid"/>
+
+       <img src="https://www.galleherduffy.com/media/nextgenimages//media/catalog/category/GEMCORE_LAMINATE_1.webp" class="img-fluid"/>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap resources" id="resources">
+    <div class="res-head">
+      <h2>Resources</h2>
+      <a href="#">VIEW ALL RESOURCES →</a>
+    </div>
+    <div class="res-row">
+      <!-- <div class="res-item">
+        <div class="res-circle"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8">
+            <path d="M12 3l8 4v5c0 5-3.5 7.5-8 9-4.5-1.5-8-4-8-9V7z" />
+          </svg></div>
+      </div> -->
+      <div class="res-item">
+        <div class="res-circle"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8">
+            <rect x="4" y="3" width="16" height="18" rx="1" />
+            <line x1="8" y1="8" x2="16" y2="8" />
+            <line x1="8" y1="12" x2="16" y2="12" />
+          </svg></div>
+        <div>
+          <h4>Product Catalogs</h4>
+          <p>Browse &amp; download product catalogs</p>
+        </div>
+      </div>
+      <div class="res-item">
+        <div class="res-circle"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8">
+            <rect x="5" y="3" width="14" height="18" rx="1" />
+            <path d="M9 3v4h6V3" />
+          </svg></div>
+        <div>
+          <h4>Installation Guides</h4>
+          <p>Step-by-step guides &amp; best practices</p>
+        </div>
+      </div>
+      <div class="res-item">
+        <div class="res-circle"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 7v5l3 3" />
+          </svg></div>
+        <div>
+          <h4>Technical Support</h4>
+          <p>Expert help for your flooring projects</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap footer-top">
+      <div class="footer-col footer-brand">
+        <img src="images/galleher-duffy-horizontal-logo-footer-new.webp" alt="GalleherDuffy Logo" class="footer-logo">
+        <div class="footer-contact">
+          <span class="footer-contact-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.77 19.77 0 0 1 3 5.18 2 2 0 0 1 5 3h3a2 2 0 0 1 2 1.72 12.34 12.34 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L9.5 10.5a16 16 0 0 0 5 5l1.86-1.86a2 2 0 0 1 2.11-.45 12.34 12.34 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+          </span>
+          <span>(888) 261-2871</span>
+        </div>
+        <div class="footer-contact">
+          <span class="footer-contact-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          </span>
+          <span>1741 Junction Avenue,<br>San Jose, CA 95112</span>
+        </div>
+      </div>
+      <div class="footer-col footer-links">
+        <div class="footer-heading">ABOUT</div>
+        <a href="#">About Us</a>
+        <a href="#">Artivo Surfaces</a>
+        <a href="#">Executive Team</a>
+        <a href="#">Contact Us</a>
+        <a href="#">Career</a>
+        <a href="#">Finance & Credit Services</a>
+      </div>
+      <div class="footer-col footer-links">
+        <div class="footer-heading">WHAT WE OFFER</div>
+        <a href="#">43 Store Locations To Serve You</a>
+        <a href="#">Easy Convenient Online Ordering</a>
+        <a href="#">Fast Secure Order Checkout</a>
+        <a href="#">Pro Flooring Resources Available</a>
+        <a href="#">Flexible Order Delivery, Will Call, Or Pickup</a>
+      </div>
+      <div class="footer-col footer-support">
+        <div class="footer-heading">CUSTOMER SUPPORT</div>
+        <div class="support-card">
+          <div class="support-card-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>
+          </div>
+          <div class="support-card-content">
+            <div class="support-title">Online Customer Service Day/Hours</div>
+            <div class="support-hours">Mon - Fri 7:00 AM - 4:30 PM (PT)</div>
+            <a href="#" class="support-link">Click Here for store hours</a>
+          </div>
+        </div>
+        <div class="footer-small-links">
+          <a href="#">Help</a>
+          <a href="#">FAQ</a>
+        </div>
+      </div>
+    </div>
+    <div class="wrap footer-middle">
+      <div class="footer-tags">
+        <span>ALSO OF INTEREST</span>
+        <a href="#">Hardwood Adhesives</a>
+        <a href="#">Carpet Cushion</a>
+        <a href="#">Self-Leveling</a>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <div class="footer-copy">Artivo Surfaces © Copyright 2025. All Rights Reserved.</div>
+      <div class="footer-policy">
+        <a href="#">Sitemap</a>
+        <span>|</span>
+        <a href="#">Privacy Policy</a>
+        <span>|</span>
+        <a href="#">Terms of Service</a>
+        <span>|</span>
+        <a href="#">CA Notice</a>
+        <span>|</span>
+        <a href="#" class="do-not-sell">Do Not Sell or Share My Information</a>
+      </div>
+      <div class="footer-social">
+        <a href="#" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3Z"/></svg></a>
+        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-14h4v2"/><rect x="2" y="9" width="4" height="12" rx="1" ry="1"/><circle cx="4" cy="4" r="2"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      function createSlider(containerSelector, slideSelector, arrowSelector, dotSelector, intervalMs) {
+        const container = document.querySelector(containerSelector);
+        if (!container) return;
+
+        const slides = Array.from(container.querySelectorAll(slideSelector));
+        const arrows = Array.from(container.querySelectorAll(arrowSelector));
+        const dots = dotSelector ? Array.from(container.querySelectorAll(dotSelector)) : [];
+        let currentIndex = 0;
+        let autoPlayId;
+
+        function showSlide(index) {
+          currentIndex = (index + slides.length) % slides.length;
+          slides.forEach((slide, i) => slide.classList.toggle('active', i === currentIndex));
+          dots.forEach((dot, i) => dot.classList.toggle('active', i === currentIndex));
+        }
+
+        function resetAutoPlay() {
+          if (!intervalMs) return;
+          clearInterval(autoPlayId);
+          autoPlayId = setInterval(() => showSlide(currentIndex + 1), intervalMs);
+        }
+
+        arrows.forEach((arrow) => {
+          arrow.addEventListener('click', () => {
+            const direction = arrow.dataset.direction === 'next' ? 1 : -1;
+            showSlide(currentIndex + direction);
+            resetAutoPlay();
+          });
+        });
+
+        dots.forEach((dot, i) => {
+          dot.addEventListener('click', () => {
+            showSlide(i);
+            resetAutoPlay();
+          });
+        });
+
+        showSlide(0);
+        resetAutoPlay();
+      }
+
+      createSlider('.hero', '.hero-slide', '.hero-arrow', null, 5000);
+      createSlider('.promo-section', '.promo-slide', '.promo-arrow', '.promo-dots span', 6000);
+    });
+  </script>
+
+</body>
+
+</html>
